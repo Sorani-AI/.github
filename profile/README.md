@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Sorani-AI/.github/main/profile/assets/sorani-hero.svg?v=76137711" width="1280" alt="Sorani — Intelligence, orchestrated." />
+<img src="https://raw.githubusercontent.com/Sorani-AI/.github/refs/heads/main/profile/assets/sorani-hero.svg" width="1280" alt="Sorani — Intelligence, orchestrated." />
 
 <p align="center">
   <a href="#soranios">SoraniOS</a> &nbsp; · &nbsp;
@@ -15,7 +15,7 @@ SoraniOS brings AI agents, shared context and human judgment together in one ope
 
 We’re building SoraniOS to run Sorani. When one agent learns something that changes the plan, every team it affects should know what changed, why it matters and who acts next.
 
-<img src="https://raw.githubusercontent.com/Sorani-AI/.github/main/profile/assets/sorani-system.svg?v=0e85260b" width="1280" alt="SoraniOS uses company goals, customer needs, work in progress and past decisions to assign tasks, share updates, flag conflicts and get approval. Each decision becomes part of the context agents share." />
+<img src="https://raw.githubusercontent.com/Sorani-AI/.github/refs/heads/main/profile/assets/sorani-system.svg" width="1280" alt="SoraniOS uses company goals, customer needs, work in progress and past decisions to assign tasks, share updates, flag conflicts and get approval. Each decision becomes part of the context agents share." />
 
 ## Our approach
 
