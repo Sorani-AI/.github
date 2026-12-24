@@ -1,59 +1,62 @@
-<img src="https://raw.githubusercontent.com/Sorani-AI/.github/refs/heads/main/profile/assets/sorani-hero.svg" width="1280" alt="Sorani — Intelligence, orchestrated." />
+<img src="https://raw.githubusercontent.com/Sorani-AI/.github/main/profile/assets/sorani-hero.svg" width="1280" alt="Sorani — Enterprise Intelligence, Orchestrated" />
 
 <p align="center">
-  <a href="#soranios">SoraniOS</a> &nbsp; · &nbsp;
+  <a href="#capabilities">Capabilities</a> &nbsp; · &nbsp;
   <a href="#our-approach">Our approach</a> &nbsp; · &nbsp;
   <a href="#in-practice">In practice</a> &nbsp; · &nbsp;
   <a href="https://sorani.ai/">sorani.ai</a>
 </p>
 
-## SoraniOS
+## Many agents. One company.
 
-**Many agents. One company.**
+Sorani gives people and AI agents a shared operating system for running your company. Bring your own AI providers or use the ones built in.
 
-SoraniOS brings AI agents, shared context and human judgment together in one operating system for your business.
+Sales and finance can use different AI providers and still work from the same customer agreement. We’re building SoraniOS so their agents can share what changed, follow your company’s rules and know when to involve a person.
 
-We’re building SoraniOS to run Sorani. When one agent learns something that changes the plan, every team it affects should know what changed, why it matters and who acts next.
+<img src="https://raw.githubusercontent.com/Sorani-AI/.github/main/profile/assets/sorani-system.svg" width="1280" alt="SoraniOS connects buyer needs, company goals, work in progress and approval rules to Market Intelligence, Corporate Strategy, Agent Orchestration and Human–Agent Teams. Decisions become shared context." />
 
-<img src="https://raw.githubusercontent.com/Sorani-AI/.github/refs/heads/main/profile/assets/sorani-system.svg" width="1280" alt="SoraniOS uses company goals, customer needs, work in progress and past decisions to assign tasks, share updates, flag conflicts and get approval. Each decision becomes part of the context agents share." />
+## Capabilities
+
+| Capability | What your teams can do |
+| --- | --- |
+| [**Market Intelligence**](https://sorani.ai/#market-intelligence) | Find gaps in the market by comparing what buyers need, what competitors charge and where customers still struggle. |
+| [**Corporate Strategy**](https://sorani.ai/#corporate-strategy) | Weigh a new market against expanding your existing business or staying the course. See which option fits your goals, budget and capacity. |
+| [**Agent Orchestration**](https://sorani.ai/#agent-orchestration) | Coordinate agent clusters across teams and AI providers. Give each cluster a goal and pass its findings to the teams that depend on them. |
+| [**Human–Agent Teams**](https://sorani.ai/#human-agent-teams) | Decide what agents can do and who approves exceptions. A sales agent can prepare a quote while a manager approves the discount. |
 
 ## Our approach
 
-- **Coordinate the work.** You set the goal. The Intelligence Orchestrator assigns work across your AI agents, tracks dependencies and hands off each result to the agent that needs it.
-- **Share context.** Agents subscribe to relevant updates through a shared context bus. When a customer changes a requirement, the agents working on it receive the change, its source and the decisions behind the original plan.
-- **Set the limits.** You decide where agents can act independently. At Sorani, agents can research a market and draft a proposal. Contacting a customer, spending money or making a commitment requires human approval.
+**What would change your mind?**
 
-**What would change our minds?**
-
-Today, we use SoraniOS to decide what’s worth building. A live research brief shows us the case for each idea, the strongest objection and what to test next. We record why we made each decision so we can revisit it when the evidence changes.
+A live decision brief shows the evidence for each option and the strongest argument against it. When a supplier changes a delivery date, you can see which customers are affected, what it would cost to deliver on time and who can approve the extra expense.
 
 ## In practice
 
-**One change. Two decisions.**
+**One order. Two ways to deliver.**
 
-Imagine a buyer asks to launch in 60 days instead of 90. A sales agent records the request once. What happens next depends on where your company is in its growth.
+A customer wants to double an order and keep the original delivery date. Half the goods are ready to ship. The rest are still at the factory. Agents from three teams compare two options.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**Entering a market**
+**Rush delivery**
 
-The operations agent finds a partner who can meet the deadline. The finance agent uses the partner’s quote to recalculate the margin.
+Logistics finds a flight for the extra units. Finance recalculates the margin with air freight. Sales checks whether the contract allows a rush fee.
 
-*Would you accept a lower margin to win your first customer in this market?*
+*Would you absorb the extra cost or ask the customer to share it?*
 
 </td>
 <td width="50%" valign="top">
 
-**Expanding**
+**Split delivery**
 
-The operations agent spots a conflict with two existing launches. The finance agent compares the cost of extra staff with the profit on the new contract.
+Sales checks how much the customer needs now. Logistics finds a ground route for the balance. Finance weighs the freight savings against a later payment.
 
-*Would you add staff, propose a phased launch or turn down the contract?*
+*Would two deliveries keep the customer’s production line running?*
 
 </td>
 </tr>
 </table>
 
-Once you decide, the agents share the updated plan and the reasoning behind it.
+Once you decide, the agents share the updated plan and the reason behind it with everyone involved.
