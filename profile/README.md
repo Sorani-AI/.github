@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Sorani-AI/.github/main/profile/assets/sorani-hero.svg" width="1280" alt="Sorani — Enterprise Intelligence, Orchestrated" />
+<img src="https://raw.githubusercontent.com/Sorani-AI/.github/main/profile/assets/sorani-hero.svg?v=2" width="1280" alt="Sorani Intelligence — Where should your company invest next?" />
 
 <p align="center">
   <a href="#capabilities">Capabilities</a> &nbsp; · &nbsp;
@@ -7,56 +7,35 @@
   <a href="https://sorani.ai/">sorani.ai</a>
 </p>
 
-## Many agents. One company.
-
-Sorani gives people and AI agents a shared operating system for running your company. Bring your own AI providers or use the ones built in.
-
-Sales and finance can use different AI providers and still work from the same customer agreement. We’re building SoraniOS so their agents can share what changed, follow your company’s rules and know when to involve a person.
-
-<img src="https://raw.githubusercontent.com/Sorani-AI/.github/main/profile/assets/sorani-system.svg" width="1280" alt="SoraniOS connects buyer needs, company goals, work in progress and approval rules to Market Intelligence, Corporate Strategy, Agent Orchestration and Human–Agent Teams. Decisions become shared context." />
+**Sorani Intelligence** helps strategy teams decide which markets to enter, which opportunities to fund and what to test first. Trace each finding to its source, compare the evidence for and against an investment and see where the case still depends on assumptions.
 
 ## Capabilities
 
-| Capability | What your teams can do |
+| Capability | The question it helps you answer |
 | --- | --- |
-| [**Market Intelligence**](https://sorani.ai/#market-intelligence) | Find gaps in the market by comparing what buyers need, what competitors charge and where customers still struggle. |
-| [**Corporate Strategy**](https://sorani.ai/#corporate-strategy) | Weigh a new market against expanding your existing business or staying the course. See which option fits your goals, budget and capacity. |
-| [**Agent Orchestration**](https://sorani.ai/#agent-orchestration) | Coordinate agent clusters across teams and AI providers. Give each cluster a goal and pass its findings to the teams that depend on them. |
-| [**Human–Agent Teams**](https://sorani.ai/#human-agent-teams) | Decide what agents can do and who approves exceptions. A sales agent can prepare a quote while a manager approves the discount. |
+| [**Market Intelligence**](https://sorani.ai/#market-intelligence) | **Who is buying?** Compare what buyers ask for, what they use today and what they pay. Distinguish demand for your product from growth in the wider market. |
+| [**Investment Evaluation**](https://sorani.ai/#investment-evaluation) | **Is this opportunity worth funding?** Weigh buyer demand against competition, pricing and the cost of entry. Identify the gaps that could change the investment case. |
+| [**Corporate Strategy**](https://sorani.ai/#corporate-strategy) | **Where should we focus?** Compare entering a new market, expanding an existing business and staying the course against your goals, budget and capacity. |
+
+<img src="https://raw.githubusercontent.com/Sorani-AI/.github/main/profile/assets/sorani-system.svg?v=2" width="1280" alt="Sorani Intelligence connects buyer demand, competitor pricing and company goals to Market Intelligence, Investment Evaluation and Corporate Strategy. New evidence can change the decision." />
 
 ## Our approach
 
 **What would change your mind?**
 
-A live decision brief shows the evidence for each option and the strongest argument against it. When a supplier changes a delivery date, you can see which customers are affected, what it would cost to deliver on time and who can approve the extra expense.
+A city publishes a tender that matches your product. It looks like a promising opening until you check the award records and see the same supplier winning year after year. Before you fund a bid, find out what would persuade the city to switch.
 
 ## In practice
 
-**One order. Two ways to deliver.**
+**One pilot. Two markets.**
 
-A customer wants to double an order and keep the original delivery date. Half the goods are ready to ship. The rest are still at the factory. Agents from three teams compare two options.
+Your software helps staff search internal documents. Cities are publishing tenders and manufacturers are requesting demos. You have the budget for one pilot.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Potential buyer | Evidence to check | What would justify a pilot? |
+| --- | --- | --- |
+| **Cities** | Past awards, qualification rules and the next bid deadline. | You can qualify in time, and the likely contract value covers the cost of entry. |
+| **Manufacturers** | Time lost searching for instructions, the cost of delays and who controls the budget. | A plant manager will fund a trial with a measurable target for time saved. |
 
-**Rush delivery**
+If neither case holds up, you can keep the budget uncommitted and test the assumption most likely to change the decision.
 
-Logistics finds a flight for the extra units. Finance recalculates the margin with air freight. Sales checks whether the contract allows a rush fee.
-
-*Would you absorb the extra cost or ask the customer to share it?*
-
-</td>
-<td width="50%" valign="top">
-
-**Split delivery**
-
-Sales checks how much the customer needs now. Logistics finds a ground route for the balance. Finance weighs the freight savings against a later payment.
-
-*Would two deliveries keep the customer’s production line running?*
-
-</td>
-</tr>
-</table>
-
-Once you decide, the agents share the updated plan and the reason behind it with everyone involved.
+[Explore Sorani Intelligence →](https://sorani.ai/)
